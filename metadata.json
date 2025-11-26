@@ -1,0 +1,5 @@
+{
+  "name": "LEXia",
+  "description": "Um assistente de IA para responder perguntas sobre leis municipais, estaduais e federais do Brasil, utilizando a busca do Google para fornecer informações atualizadas e fontes confiáveis.",
+  "requestFramePermissions": []
+}
